@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #232428;
+      color: #f2f3f5;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      padding: 35px;
+      background: #313338;
+      border-radius: 14px;
+    }
+
+    h1, h2 {
+      color: #ffffff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .updated {
+      text-align: center;
+      color: #b5bac1;
+      margin-bottom: 35px;
+    }
+
+    a {
+      color: #00a8fc;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Terms of Service</h1>
+    <p class="updated">Last updated: December 19, 2026</p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By inviting, accessing, or using this Discord bot,
+      you agree to these Terms of Service. If you do not
+      agree, please stop using the bot.
+    </p>
+
+    <h2>2. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use the bot for illegal activities.</li>
+      <li>Abuse, exploit, or intentionally disrupt the bot.</li>
+      <li>Attempt to gain unauthorized access to the bot.</li>
+      <li>Use the bot to harass or harm other users.</li>
+    </ul>
+
+    <h2>3. Availability</h2>
+    <p>
+      The bot is provided on an "as is" and "as available"
+      basis. We do not guarantee uninterrupted operation
+      or permanent availability.
+    </p>
+
+    <h2>4. Data and Privacy</h2>
+    <p>
+      Your use of the bot is also subject to our
+      Privacy Policy, which explains how information
+      may be collected, used, and stored.
+    </p>
+
+    <h2>5. Changes to the Service</h2>
+    <p>
+      We reserve the right to update, modify, suspend,
+      or discontinue any bot feature at any time.
+    </p>
+
+    <h2>6. Termination</h2>
+    <p>
+      Access to the bot may be restricted if these
+      Terms are violated or if necessary to protect
+      the service and its users.
+    </p>
+
+    <h2>7. Changes to These Terms</h2>
+    <p>
+      These Terms may be updated from time to time.
+      Continued use of the bot after changes means
+      you accept the updated Terms.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      For questions about these Terms, contact the
+      bot owner through the support server or contact
+      method provided with the bot.
+    </p>
+  </main>
+</body>
+</html>
